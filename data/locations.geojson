@@ -1,0 +1,178 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "n1",
+        "category": "nature",
+        "name": "Englischer Garten",
+        "subtitle": "Kühler Freiraum & Erholung",
+        "description": "Der Englische Garten ist eine der größten Stadtparks der Welt und bietet Münchens Besucherinnen an heißen Sommertagen Abkühlung. Mit dem Eisbach, zahlreichen Liegewiesen und dichten Baumbeständen ist er ein wichtiger Klimapuffer für die Innenstadt.",
+        "tags": ["Park", "Wasser", "Erholung"],
+        "image": "https://picsum.photos/seed/englischer/800/400",
+        "tip": "Der Eisbach ist im Sommer bis zu 5°C kühler als die Umgebung.",
+        "links": [
+          { "label": "Mehr erfahren", "url": "#" },
+          { "label": "Route planen", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.6066, 48.1642] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "n2",
+        "category": "nature",
+        "name": "Botanischer Garten",
+        "subtitle": "Biodiversität & kühlende Stadtinfrastruktur",
+        "description": "Der Botanische Garten München-Nymphenburg beherbergt rund 14.000 Pflanzenarten und bietet grüne Infrastruktur, die aktiv zur Stadtklimaregulierung beiträgt. Ein Ort der Biodiversität und ruhigen Erholung abseits des Tourismustrubels.",
+        "tags": ["Garten", "Biodiversität", "Natur"],
+        "image": "https://picsum.photos/seed/botanik/800/400",
+        "tip": "Eintritt: 5,50 € – deutlich günstiger als viele andere Sehenswürdigkeiten.",
+        "links": [
+          { "label": "Website", "url": "#" },
+          { "label": "Öffnungszeiten", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5018, 48.1583] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "n3",
+        "category": "nature",
+        "name": "Isarrenaturierung",
+        "subtitle": "Gewässerentwicklung & Klimaanpassung",
+        "description": "Die renaturierte Isar ist ein Paradebeispiel für erfolgreiche urbane Klimaanpassung. Durch die Wiederherstellung natürlicher Flussdynamiken entstanden kühlende Grünkorridore, die das Stadtmikroklima spürbar verbessern.",
+        "tags": ["Isar", "Renaturierung", "Klimaanpassung"],
+        "image": "https://picsum.photos/seed/isar/800/400",
+        "tip": "Badeplätze entlang der Isar sind kostenlos und gut erreichbar.",
+        "links": [
+          { "label": "Badestellen-Karte", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5800, 48.0980] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "n4",
+        "category": "nature",
+        "name": "Nymphenburg",
+        "subtitle": "Grüner Kulturraum mit historischem Mehrwert",
+        "description": "Der Schlosspark Nymphenburg verbindet kulturellen Tourismus mit grüner Infrastruktur. Weitläufige Parkanlagen, Wasserkanäle und alter Baumbestand schaffen angenehme Temperaturen auch an Hitzetagen.",
+        "tags": ["Schloss", "Park", "Kultur"],
+        "image": "https://picsum.photos/seed/nymphenburg/800/400",
+        "tip": "Der Park ist kostenlos zugänglich – nur das Schloss kostet Eintritt.",
+        "links": [
+          { "label": "Schloss-Website", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5033, 48.1581] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "m1",
+        "category": "mobility",
+        "name": "Fahrradstraßen München",
+        "subtitle": "Nachhaltige Mobilitätsachsen",
+        "description": "München verfügt über ein wachsendes Netz an Fahrradstraßen, auf denen Radfahrende Vorrang haben. Diese Routen bieten eine klimafreundliche, günstige und gesunde Alternative zum motorisierten Verkehr – und ermöglichen gleichzeitig das Entdecken der Stadt aus einer anderen Perspektive.",
+        "tags": ["Fahrrad", "Mobilität", "Kostenlos"],
+        "image": "https://picsum.photos/seed/fahrrad/800/400",
+        "tip": "MVG-Mieträder sind stadtweit verfügbar – für Kurzstrecken ideal.",
+        "links": [
+          { "label": "Radlnetz München", "url": "#" },
+          { "label": "MVG Rad mieten", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5757, 48.1350] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "m2",
+        "category": "mobility",
+        "name": "Marienplatz & Fußgängerzone",
+        "subtitle": "Thermisch belasteter Knotenpunkt",
+        "description": "Der Marienplatz ist Münchens touristisches Zentrum – gleichzeitig einer der am stärksten versiegelten und thermisch belasteten Orte der Stadt. Als Beispiel zeigt er, wie Mobilität und Stadtplanung Hitze verstärken können, und motiviert zum Erkunden kühlerer Alternativen.",
+        "tags": ["Innenstadt", "Hitzehotspot", "Fußgängerzone"],
+        "image": "https://picsum.photos/seed/marienplatz/800/400",
+        "tip": "Frühmorgens oder abends ist der Platz deutlich angenehmer.",
+        "links": [
+          { "label": "Stadtzentrum-Karte", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5755, 48.1374] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "m3",
+        "category": "mobility",
+        "name": "Hauptbahnhof – ÖPNV-Hub",
+        "subtitle": "Nachhaltige Anreise & Stadtmobilität",
+        "description": "Münchens Hauptbahnhof ist zentraler Knotenpunkt für nachhaltige Stadtmobilität. Von hier aus sind alle wichtigen Klimaorte per U-Bahn, S-Bahn, Bus oder MVG-Rad erreichbar – eine komplett autofreie Erkundung Münchens ist problemlos möglich.",
+        "tags": ["ÖPNV", "Bahnhof", "Nachhaltigkeit"],
+        "image": "https://picsum.photos/seed/hbf/800/400",
+        "tip": "Das MVV-Tageskarte ist günstig und deckt alle Verkehrsmittel ab.",
+        "links": [
+          { "label": "MVV Fahrplan", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5597, 48.1402] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "u1",
+        "category": "urban",
+        "name": "Solar-City Riem",
+        "subtitle": "Nachhaltige Stadtentwicklung & Energie",
+        "description": "Die Solar-City Riem ist ein Beispiel für innovative, energieeffiziente Stadtentwicklung in München. Das ehemalige Flughafengelände wurde zu einem Modellquartier mit Solarenergie, nachhaltiger Architektur und grüner Infrastruktur umgestaltet.",
+        "tags": ["Solar", "Stadtentwicklung", "Innovation"],
+        "image": "https://picsum.photos/seed/solarriem/800/400",
+        "tip": "Die Messestadt Riem ist mit der U2 direkt erreichbar.",
+        "links": [
+          { "label": "Stadtviertel-Info", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.6878, 48.1433] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "u2",
+        "category": "urban",
+        "name": "Paulaner & Kreislaufwirtschaft",
+        "subtitle": "Nachhaltige Produktion in der Stadt",
+        "description": "Das Paulaner Brauhaus steht als Beispiel für Kreislaufwirtschaft im urbanen Kontext: Ressourcenschonung, Energieeffizienz und lokale Produktion zeigen, wie traditionelle Industrie und Nachhaltigkeit Hand in Hand gehen können.",
+        "tags": ["Kreislaufwirtschaft", "Industrie", "Lokal"],
+        "image": "https://picsum.photos/seed/paulaner/800/400",
+        "tip": "Nockherberg und Vierjahreszeitenpark liegen direkt nebenan.",
+        "links": [
+          { "label": "Paulaner Nachhaltigkeitsbericht", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5764, 48.1200] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "u3",
+        "category": "urban",
+        "name": "Wasserversorgung München",
+        "subtitle": "Trinkwasser, Infrastruktur & Daseinsvorsorge",
+        "description": "München gilt weltweit als Vorbild für nachhaltige Trinkwasserversorgung. Das Wasser kommt aus dem Alpenvorland und wird ohne aufwendige Aufbereitung direkt ins Netz eingespeist. Öffentliche Trinkwasserbrunnen machen dieses Wasser für alle zugänglich.",
+        "tags": ["Wasser", "Infrastruktur", "Kostenlos"],
+        "image": "https://picsum.photos/seed/wasser/800/400",
+        "tip": "Trinkwasserbrunnen sind auf der Karte markiert – kostenlose Abkühlung!",
+        "links": [
+          { "label": "Brunnen-Karte", "url": "#" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [11.5490, 48.1200] }
+    }
+  ]
+}

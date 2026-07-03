@@ -1,0 +1,183 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [11.58924, 48.13308],
+          [11.58850, 48.13560],
+          [11.58771, 48.14347],
+          [11.58640, 48.14440],
+          [11.58554, 48.14979],
+          [11.58897, 48.14900],
+          [11.59200, 48.15200],
+          [11.59625, 48.15991],
+          [11.60100, 48.16200],
+          [11.60613, 48.16482]
+        ]
+      },
+      "properties": {
+        "id": "hitze_aktiv",
+        "category": "aktiv",
+        "name": "Isar & Englischer Garten",
+        "nameEn": "Isar & English Garden",
+        "color": "#1565C0",
+        "routeType": "Hitzeroute · Aktiv",
+        "routeTypeEn": "Heat Route · Active",
+        "distance": "~3,5 km",
+        "duration": "ca. 50 min",
+        "shade": "≈ 85 %",
+        "desc": "Vom Müllerschen Volksbad entlang des kühlen Isarufers zur Eisbachwelle, dann durch die schattigen Wege des Englischen Gartens zum Kleinhesseloher See.",
+        "descEn": "From Müllersches Volksbad along the cool Isar riverbank to the Eisbach wave, then through the shaded paths of the English Garden to Kleinhesseloher See.",
+        "waypoints": [
+          {
+            "name": "Müllersches Volksbad",
+            "nameEn": "Müllersches Volksbad",
+            "coords": [11.58924, 48.13308]
+          },
+          {
+            "name": "Eisbachwelle",
+            "nameEn": "Eisbach Wave",
+            "coords": [11.58771, 48.14347]
+          },
+          {
+            "name": "Milchhäusl",
+            "nameEn": "Milchhäusl",
+            "coords": [11.58554, 48.14979]
+          },
+          {
+            "name": "Kleinhesseloher See",
+            "nameEn": "Kleinhesseloher Lake",
+            "coords": [11.59625, 48.15991]
+          },
+          {
+            "name": "Englischer Garten",
+            "nameEn": "English Garden",
+            "coords": [11.60613, 48.16482]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [11.58287, 48.12973],
+          [11.58100, 48.13200],
+          [11.57900, 48.13400],
+          [11.57593, 48.13527],
+          [11.57541, 48.13711],
+          [11.57700, 48.14000],
+          [11.57850, 48.14200],
+          [11.58050, 48.14380],
+          [11.58587, 48.14537],
+          [11.59093, 48.14987],
+          [11.59209, 48.15255]
+        ]
+      },
+      "properties": {
+        "id": "hitze_kulturell",
+        "category": "kulturell",
+        "name": "Hofgarten & Englischer Garten",
+        "nameEn": "Hofgarten & English Garden",
+        "color": "#6A1B9A",
+        "routeType": "Hitzeroute · Kulturell",
+        "routeTypeEn": "Heat Route · Cultural",
+        "distance": "~3,0 km",
+        "duration": "ca. 45 min",
+        "shade": "≈ 75 %",
+        "desc": "Vom Deutschen Museum am Isar-Ufer entlang zum Viktualienmarkt und Marienplatz, dann durch den kühlen Hofgarten bis in den Englischen Garten zu Japanischem Teehaus, Monopteros und Chinesischem Turm.",
+        "descEn": "From the Deutsches Museum along the Isar bank to Viktualienmarkt and Marienplatz, then through the cool Hofgarten into the English Garden — Japanese Tea House, Monopteros, and Chinese Tower.",
+        "waypoints": [
+          {
+            "name": "Deutsches Museum",
+            "nameEn": "Deutsches Museum",
+            "coords": [11.58287, 48.12973]
+          },
+          {
+            "name": "Viktualienmarkt",
+            "nameEn": "Viktualienmarkt",
+            "coords": [11.57593, 48.13527]
+          },
+          {
+            "name": "Marienplatz",
+            "nameEn": "Marienplatz",
+            "coords": [11.57541, 48.13711]
+          },
+          {
+            "name": "Japanisches Teehaus Kanshoan",
+            "nameEn": "Japanese Tea House Kanshoan",
+            "coords": [11.58587, 48.14537]
+          },
+          {
+            "name": "Monopteros",
+            "nameEn": "Monopteros",
+            "coords": [11.59093, 48.14987]
+          },
+          {
+            "name": "Chinesischer Turm",
+            "nameEn": "Chinese Tower",
+            "coords": [11.59209, 48.15255]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [11.50385, 48.16026],
+          [11.50100, 48.16150],
+          [11.49961, 48.16329],
+          [11.50400, 48.16300],
+          [11.51500, 48.16200],
+          [11.52400, 48.16200],
+          [11.52700, 48.16500],
+          [11.53200, 48.17237],
+          [11.53600, 48.17300],
+          [11.54146, 48.17350]
+        ]
+      },
+      "properties": {
+        "id": "hitze_nachhaltig",
+        "category": "nachhaltig",
+        "name": "Nymphenburg & Olympiapark",
+        "nameEn": "Nymphenburg & Olympic Park",
+        "color": "#2E7D32",
+        "routeType": "Hitzeroute · Nachhaltig",
+        "routeTypeEn": "Heat Route · Sustainable",
+        "distance": "~4,5 km",
+        "duration": "ca. 65 min",
+        "shade": "≈ 80 %",
+        "desc": "Vom Museum Mensch und Natur durch den Botanischen Garten, entlang des kühlen Nymphenburger Kanals nach Nordosten, vorbei an der Wasserversorgung bis zum grünen Olympiapark.",
+        "descEn": "From Museum Mensch und Natur through the Botanical Garden, along the cool Nymphenburg Canal northeast past the water supply facility to the green Olympic Park.",
+        "waypoints": [
+          {
+            "name": "Museum Mensch und Natur",
+            "nameEn": "Museum of Mankind and Nature",
+            "coords": [11.50385, 48.16026]
+          },
+          {
+            "name": "Botanischer Garten Nymphenburg",
+            "nameEn": "Nymphenburg Botanical Garden",
+            "coords": [11.49961, 48.16329]
+          },
+          {
+            "name": "Wasserversorgung",
+            "nameEn": "Water Supply",
+            "coords": [11.53200, 48.17237]
+          },
+          {
+            "name": "Flohmarkt Olympiapark",
+            "nameEn": "Olympic Park Flea Market",
+            "coords": [11.54146, 48.17350]
+          }
+        ]
+      }
+    }
+  ]
+}

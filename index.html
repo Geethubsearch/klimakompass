@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KlimaKompass München</title>
+  <meta name="description" content="Entdecke München nachhaltig – kühl, grün und klimafreundlich. Ein interaktiver Guide für hitzeangepassten Städtetourismus.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/logo_icon.png" type="image/png">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="css/style.css?v=12">
+</head>
+<body>
+
+<div class="app-shell" id="app-shell">
+
+  <!-- =====================================================
+       NAVBAR
+  ====================================================== -->
+  <nav class="navbar">
+    <a class="navbar__logo" href="#">
+      <img src="assets/logo_icon.png" alt="KlimaKompass Logo" class="navbar__logo-img"
+           onerror="this.style.display='none'">
+      <span class="navbar__logo-name" data-i18n="nav.logo">KlimaKompass München</span>
+    </a>
+    <div class="navbar__actions">
+      <!-- Language Switcher -->
+      <button class="lang-toggle" id="lang-toggle" aria-label="Switch language / Sprache wechseln">
+        <span class="lang-toggle__flag" id="lang-flag">🇬🇧</span>
+        <span class="lang-toggle__code" id="lang-code">EN</span>
+      </button>
+      <button class="btn-map-toggle" id="btn-map-toggle" data-i18n="nav.map.open">
+        🗺️ Karte öffnen
+      </button>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       MAIN CONTENT
+  ====================================================== -->
+  <main class="main-content">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" role="presentation"></div>
+      <div class="hero__content">
+        <div class="hero__badge" data-i18n="hero.badge">🌍 ClimateCompass Munich · SoSe 2026</div>
+        <h1 class="hero__title" data-i18n="hero.title">
+          München <span>nachhaltig</span><br>entdecken
+        </h1>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">
+          Finde kühle Oasen, klimafreundliche Routen und spannende Orte der Stadtentwicklung –
+          zugeschnitten auf deinen persönlichen Reisestil.
+        </p>
+        <div class="hero__cta">
+          <button class="btn-primary" id="btn-start-quiz" data-i18n="hero.btn.quiz">
+            Quiz starten ↓
+          </button>
+          <button class="btn-secondary" id="btn-hero-map" data-i18n="hero.btn.map">
+            Karte erkunden 🗺️
+          </button>
+        </div>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span data-i18n="hero.scroll">scrollen</span>
+        <span>↓</span>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+      <div class="section-header">
+        <span class="section-label" data-i18n="cats.label">Entdecke München</span>
+        <h2 class="section-title" data-i18n="cats.title">Drei Wege durch die Stadt</h2>
+        <p class="section-desc" data-i18n="cats.desc">Je nach deinem Reisestil zeigen wir dir die passenden Orte – direkt auf der interaktiven Karte.</p>
+      </div>
+
+      <div class="categories__grid">
+        <div class="category-card category-card--aktiv" data-open-category="aktiv" role="button" tabindex="0" aria-label="Kategorie Aktiv öffnen">
+          <div class="category-card__emoji">🏃</div>
+          <div class="category-card__title" data-i18n="cat.aktiv.title">Aktiv — Bewegung & Natur</div>
+          <p class="category-card__desc">
+            <span data-i18n="cat.aktiv.desc">Isar, Englischer Garten, Fahrradrouten — München für alle, die unterwegs sind.</span>
+          </p>
+          <span class="category-card__count" data-i18n="cat.aktiv.count">14 Orte</span>
+        </div>
+
+        <div class="category-card category-card--kulturell" data-open-category="kulturell" role="button" tabindex="0" aria-label="Kategorie Kulturell öffnen">
+          <div class="category-card__emoji">🏛️</div>
+          <div class="category-card__title" data-i18n="cat.kulturell.title">Kulturell — Geschichte & Erleben</div>
+          <p class="category-card__desc">
+            <span data-i18n="cat.kulturell.desc">Marienplatz, Museen und urbane Geschichten — die Seele der Stadt entdecken.</span>
+          </p>
+          <span class="category-card__count" data-i18n="cat.kulturell.count">8 Orte</span>
+        </div>
+
+        <div class="category-card category-card--nachhaltig" data-open-category="nachhaltig" role="button" tabindex="0" aria-label="Kategorie Nachhaltig öffnen">
+          <div class="category-card__emoji">🌱</div>
+          <div class="category-card__title" data-i18n="cat.nach.title">Nachhaltig — Umwelt & Zukunft</div>
+          <p class="category-card__desc">
+            <span data-i18n="cat.nach.desc">Wasserversorgung, Renaturierung und grüne Infrastruktur — Münchens ökologische Zukunft.</span>
+          </p>
+          <span class="category-card__count" data-i18n="cat.nach.count">10 Orte</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz-section" id="quiz-section">
+      <div class="quiz-wrapper">
+        <div class="section-header">
+          <span class="section-label" data-i18n="quiz.label">Dein persönlicher Kompass</span>
+          <h2 class="section-title" data-i18n="quiz.title">Welcher Stadtentdecker bist du?</h2>
+          <p class="section-desc">
+            <span data-i18n="quiz.desc">7 kurze Fragen – am Ende zeigen wir dir die Münchner Orte, die perfekt zu dir passen.</span>
+          </p>
+        </div>
+
+        <div class="quiz-container" id="quiz-container">
+          <!-- Rendered by quiz.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO SECTION -->
+    <section class="info-section">
+      <div class="section-header">
+        <span class="section-label" data-i18n="info.label">Warum das wichtig ist</span>
+        <h2 class="section-title" data-i18n="info.title">Tourismus trifft Klimaanpassung</h2>
+        <p class="section-desc" data-i18n="info.desc">München im Sommer – heiß, belebt, und voller versteckter kühler Orte. Wir machen sie sichtbar.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-card__icon">🌡️</div>
+          <div>
+            <div class="info-card__title" data-i18n="info.heat.title">Urbane Hitze</div>
+            <p class="info-card__text" data-i18n="info.heat.text">
+              Versiegelte Flächen wie der Marienplatz können im Sommer bis zu 8°C heißer sein
+              als benachbarte Grünflächen.
+            </p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">💧</div>
+          <div>
+            <div class="info-card__title" data-i18n="info.water.title">Kostenloses Trinkwasser</div>
+            <p class="info-card__text" data-i18n="info.water.text">
+              München bietet zahlreiche öffentliche Trinkwasserbrunnen mit hochwertigem Alpenwasser –
+              kostenlos und überall.
+            </p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">🚲</div>
+          <div>
+            <div class="info-card__title" data-i18n="info.mobility.title">Klimafreundlich unterwegs</div>
+            <p class="info-card__text" data-i18n="info.mobility.text">
+              Mit Fahrrad und ÖPNV erreichst du alle Orte auf unserer Karte –
+              ohne Auto, günstig und komfortabel.
+            </p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">🏗️</div>
+          <div>
+            <div class="info-card__title" data-i18n="info.urban.title">Stadt im Wandel</div>
+            <p class="info-card__text" data-i18n="info.urban.text">
+              Projekte wie Solar-City Riem zeigen, wie München aktiv an klimaresilienter
+              Stadtentwicklung arbeitet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISITED SECTION -->
+    <section class="visited-section hidden" id="visited-section">
+      <div class="section-header">
+        <span class="section-label" data-i18n="visited.label">Meine Erkundung</span>
+        <h2 class="section-title" data-i18n="visited.title">Besuchte Orte</h2>
+      </div>
+      <div class="visited-carousel" id="visited-carousel"></div>
+    </section>
+
+    <!-- CHAT SECTION -->
+    <section class="chat-section">
+      <div class="section-header">
+        <span class="section-label" data-i18n="chat.label">KI-Assistent</span>
+        <h2 class="section-title" data-i18n="chat.title">Frag den KlimaKompass</h2>
+        <p class="section-desc" data-i18n="chat.desc">Unser KI-Assistent beantwortet deine Fragen rund um nachhaltigen Tourismus in München.</p>
+      </div>
+      <div id="chtl-inline-bot" style="width: 80%; height: 500px; margin: 0 auto;"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <img src="assets/logo_icon.png" alt="" class="footer__logo" onerror="this.style.display='none'">
+      <p>
+        <strong>KlimaKompass München</strong> · ClimateCompass Munich ·
+        <span data-i18n="footer.seminar">Seminar Berufsvorbereitung · SoSe 2026</span>
+      </p>
+      <p style="margin-top:.5rem">
+        Benedikt Glück · Hanna Leitenstorfer · Leon Gee · Saskia Kollberg ·
+        Leitung: Dr. Thomas Mayer
+      </p>
+      <p style="margin-top:.5rem">
+        <span data-i18n="footer.mapdata">Kartendaten</span> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+        · <a href="impressum.html">Impressum &amp; Bildnachweise</a>
+      </p>
+    </footer>
+
+  </main><!-- /main-content -->
+
+  <!-- =====================================================
+       MAP PANEL (right side / mobile fullscreen)
+  ====================================================== -->
+  <div class="map-panel" id="map-panel" role="complementary" aria-label="Interaktive Karte">
+
+    <!-- Top bar: category filter -->
+    <div class="map-filter-bar" role="group" aria-label="Kategorie-Filter">
+      <button class="map-filter-btn active all" data-category="all" data-i18n="map.all">Alle</button>
+      <button class="map-filter-btn aktiv" data-category="aktiv" data-i18n="map.aktiv">🏃 Aktiv</button>
+      <button class="map-filter-btn kulturell" data-category="kulturell" data-i18n="map.kulturell">🏛️ Kulturell</button>
+      <button class="map-filter-btn nachhaltig" data-category="nachhaltig" data-i18n="map.nachhaltig">🌱 Nachhaltig</button>
+      <button class="map-filter-btn nearest" id="btn-nearest" data-i18n="map.nearest">📍 Nächste Station</button>
+    </div>
+
+    <!-- Layer controls panel -->
+    <div class="layer-controls" id="layer-controls">
+      <div class="layer-controls__title" data-i18n="map.layer.title">Layer</div>
+
+      <button class="layer-toggle-btn" id="toggle-water">
+        <span class="layer-toggle-icon">💧</span>
+        <span class="layer-toggle-label" data-i18n="map.water">Trinkwasser</span>
+        <span class="layer-toggle-count">106</span>
+      </button>
+
+      <button class="layer-toggle-btn" id="toggle-districts">
+        <span class="layer-toggle-icon">🗺️</span>
+        <span class="layer-toggle-label" data-i18n="map.districts">Stadtbezirke</span>
+        <span class="layer-toggle-count">27</span>
+      </button>
+
+      <button class="layer-toggle-btn" id="toggle-temp">
+        <span class="layer-toggle-icon">🌡️</span>
+        <span class="layer-toggle-label" data-i18n="map.temp">Temperaturkarte</span>
+        <span class="layer-toggle-count">3</span>
+      </button>
+
+      <button class="layer-toggle-btn" id="toggle-mvg">
+        <span class="layer-toggle-icon">🚇</span>
+        <span class="layer-toggle-label" data-i18n="map.mvg">U-Bahn &amp; Tram</span>
+        <span class="layer-toggle-count">19</span>
+      </button>
+
+      <button class="layer-toggle-btn" id="toggle-bus">
+        <span class="layer-toggle-icon">🚌</span>
+        <span class="layer-toggle-label" data-i18n="map.bus">Bus</span>
+        <span class="layer-toggle-count">82</span>
+      </button>
+
+      <button class="layer-toggle-btn" id="toggle-sbahn">
+        <span class="layer-toggle-icon">🚆</span>
+        <span class="layer-toggle-label" data-i18n="map.sbahn">S-Bahn &amp; Regio</span>
+        <span class="layer-toggle-count">9</span>
+      </button>
+
+      <button class="layer-toggle-btn" id="toggle-hitze">
+        <span class="layer-toggle-icon">❄️</span>
+        <span class="layer-toggle-label" data-i18n="map.hitze">Hitzerouten</span>
+        <span class="layer-toggle-count">3</span>
+      </button>
+
+      <!-- Temp sub-controls (hidden until layer active) -->
+      <div class="temp-sub-controls hidden" id="temp-controls">
+        <div class="temp-time-row">
+          <button class="temp-time-btn" data-time="morgen" data-i18n="map.temp.morning">🌅 Morgen</button>
+          <button class="temp-time-btn active" data-time="mittag" data-i18n="map.temp.noon">☀️ Mittag</button>
+          <button class="temp-time-btn" data-time="abend" data-i18n="map.temp.evening">🌆 Abend</button>
+        </div>
+        <div class="temp-opacity-row">
+          <span data-i18n="map.temp.opacity">Transparenz</span>
+          <input type="range" id="temp-opacity" min="0.1" max="0.9" step="0.05" value="0.55">
+        </div>
+      </div>
+    </div>
+
+    <!-- Close map -->
+    <button class="btn-close-map" id="btn-close-map" aria-label="Karte schließen">✕</button>
+
+    <!-- Leaflet map -->
+    <div id="map"></div>
+
+    <!-- Point detail panel -->
+    <div class="point-detail" id="point-detail" role="dialog" aria-label="Ortsdetails"></div>
+
+  </div><!-- /map-panel -->
+
+</div><!-- /app-shell -->
+
+<!-- Map peek tab (only shown when map is closed) -->
+<button class="map-peek" id="map-peek-btn" aria-label="Karte öffnen">
+  <span>🗺️</span>
+  <span data-i18n="map.peek">Karte</span>
+</button>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- App (ES modules) -->
+<script type="module" src="js/app.js?v=33"></script>
+
+<script> window.chtlConfig = { chatbotId: "7144714968", display: "page_inline" } </script>
+<script async data-id="7144714968" data-display="page_inline" id="chtl-script" type="text/javascript" src="https://chatling.ai/js/embed.js"></script>
+
+</body>
+</html>
