@@ -1871,9 +1871,21 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     display: none;
   }
 
+  /* Navbar: Logo-Text darf schrumpfen (Ellipsis) statt zu überlappen */
+  .navbar { padding: 0 .75rem; gap: .5rem; }
+  .navbar__logo { min-width: 0; flex: 1 1 auto; gap: .45rem; }
+  .navbar__logo-img { height: 30px; }
+  .navbar__logo-name {
+    font-size: .85rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .navbar__actions { gap: .5rem; flex-shrink: 0; }
+
   .btn-map-toggle {
-    font-size: .8rem;
-    padding: .5rem .8rem;
+    font-size: .75rem;
+    padding: .45rem .6rem;
+    gap: .3rem;
   }
 
   .hero { min-height: 80dvh; padding: 3rem 1.25rem 5rem; }
@@ -1886,13 +1898,22 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 
   .point-detail { max-height: 85%; }
 
+  /* Filterleiste: volle Kartenbreite, horizontal wischbar statt Überlauf */
   .map-filter-bar {
     top: .6rem;
+    left: .5rem;
+    right: .5rem;
+    transform: none;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
     padding: .3rem;
     gap: .25rem;
   }
+  .map-filter-bar::-webkit-scrollbar { display: none; }
 
-  .map-filter-btn { padding: .3rem .7rem; font-size: .72rem; }
+  .map-filter-btn { flex: 0 0 auto; padding: .3rem .7rem; font-size: .72rem; }
 }
 
 @media (max-width: 480px) {
