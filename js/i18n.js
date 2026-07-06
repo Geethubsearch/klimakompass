@@ -11,11 +11,12 @@ export const TRANSLATIONS = {
     'nav.map.close':   '✕ Karte schließen',
 
     /* ── Hero ────────────────────────────────── */
-    'hero.badge':      '🌍 ClimateCompass Munich · SoSe 2026',
+    'hero.badge':      '🌍 KlimaKompass München · SoSe 2026',
     'hero.title':      'München <span>nachhaltig</span><br>entdecken',
     'hero.subtitle':   'Finde kühle Oasen, klimafreundliche Routen und spannende Orte der Stadtentwicklung – zugeschnitten auf deinen persönlichen Reisestil.',
     'hero.btn.quiz':   'Quiz starten ↓',
     'hero.btn.map':    'Karte erkunden 🗺️',
+    'hero.btn.saved':  'Gespeicherte Orte 📌',
     'hero.scroll':     'scrollen',
 
     /* ── Category cards ──────────────────────── */
@@ -119,7 +120,7 @@ export const TRANSLATIONS = {
     'map.nearest.error': 'Standort konnte nicht ermittelt werden.',
     'map.mvg':           'U-Bahn & Tram',
     'map.bus':           'Bus',
-    'map.sbahn':         'S-Bahn & Regio',
+    'map.sbahn':         'S-Bahn-Netz',
     'map.peek':          'Karte',
 
     /* ── Map popups / detail ─────────────────── */
@@ -138,10 +139,11 @@ export const TRANSLATIONS = {
     'map.hitze':               'Hitzerouten',
     'hitze.shade':             'Beschattung',
     'detail.transit':          'Mit ÖPNV anfahren',
-    'detail.visited':          'Als besucht markieren',
-    'detail.visited.done':     'Besucht',
-    'visited.title':           'Besuchte Orte',
-    'visited.label':           'Meine Erkundung',
+    'detail.visited':          'Ort speichern',
+    'detail.visited.done':     'Gespeichert',
+    'visited.title':           'Gespeicherte Orte',
+    'visited.label':           'Für später gespeichert',
+    'visited.empty':           'Noch keine gespeicherten Orte — öffne die Karte und speichere Orte über die Detailansicht.',
 
     /* ── Info section ────────────────────────── */
     'info.label':           'Warum das wichtig ist',
@@ -178,6 +180,7 @@ export const TRANSLATIONS = {
     'hero.subtitle':  'Find cool oases, climate-friendly routes and fascinating urban development sites – tailored to your personal travel style.',
     'hero.btn.quiz':  'Start Quiz ↓',
     'hero.btn.map':   'Explore Map 🗺️',
+    'hero.btn.saved': 'Saved Places 📌',
     'hero.scroll':    'scroll',
 
     /* ── Category cards ──────────────────────── */
@@ -281,7 +284,7 @@ export const TRANSLATIONS = {
     'map.nearest.error': 'Could not determine your location.',
     'map.mvg':          'U-Bahn & Tram',
     'map.bus':          'Bus',
-    'map.sbahn':        'S-Bahn & Regional',
+    'map.sbahn':        'S-Bahn Network',
     'map.peek':         'Map',
 
     /* ── Map popups / detail ─────────────────── */
@@ -300,10 +303,11 @@ export const TRANSLATIONS = {
     'map.hitze':               'Heat Routes',
     'hitze.shade':             'Shade',
     'detail.transit':          'Plan transit route',
-    'detail.visited':          'Mark as visited',
-    'detail.visited.done':     'Visited',
-    'visited.title':           'Visited Places',
-    'visited.label':           'My Journey',
+    'detail.visited':          'Save place',
+    'detail.visited.done':     'Saved',
+    'visited.title':           'Saved Places',
+    'visited.label':           'Saved for later',
+    'visited.empty':           'No saved places yet — open the map and save places from the detail view.',
 
     /* ── Info section ────────────────────────── */
     'info.label':          'Why This Matters',

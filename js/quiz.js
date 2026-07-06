@@ -2,7 +2,7 @@
  * KlimaKompass München — Quiz Engine (i18n-aware)
  */
 
-import { t } from './i18n.js?v=18';
+import { t } from './i18n.js?v=19';
 
 const WEIGHTS = {
   F1: { aktiv: [0,0,1,2,3], kulturell: [0,0,1,2,2], nachhaltig: [0,0,1,2,2] },

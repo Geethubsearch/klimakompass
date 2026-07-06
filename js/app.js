@@ -2,9 +2,9 @@
  * KlimaKompass München — App Entry Point
  */
 
-import { Quiz }                              from './quiz.js?v=14';
-import { MapHandler }                        from './map-handler.js?v=30';
-import { setLang, getLang, initLang, t }     from './i18n.js?v=18';
+import { Quiz }                              from './quiz.js?v=15';
+import { MapHandler }                        from './map-handler.js?v=31';
+import { setLang, getLang, initLang, t }     from './i18n.js?v=19';
 
 /* ── DOM refs ──────────────────────────────────────────── */
 const appShell      = document.getElementById('app-shell');
@@ -186,6 +186,17 @@ document.getElementById('btn-start-quiz')?.addEventListener('click', () => {
 });
 
 document.getElementById('btn-hero-map')?.addEventListener('click', openMap);
+
+document.getElementById('btn-hero-saved')?.addEventListener('click', () => {
+  const section  = document.getElementById('visited-section');
+  const carousel = document.getElementById('visited-carousel');
+  if (!section) return;
+  if (section.classList.contains('hidden')) {
+    if (carousel) carousel.innerHTML = `<p class="visited-empty">${t('visited.empty')}</p>`;
+    section.classList.remove('hidden');
+  }
+  section.scrollIntoView({ behavior: 'smooth' });
+});
 
 /* ── Language toggle ────────────────────────────────────── */
 

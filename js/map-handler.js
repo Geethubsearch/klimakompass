@@ -8,7 +8,7 @@
  *  4. Temperaturkarte        (temp_morgen/mittag/abend.png) — raster overlay, time-switchable
  */
 
-import { t, getLang } from './i18n.js?v=18';
+import { t, getLang } from './i18n.js?v=19';
 import { getStationDetails } from './station-details.js?v=5';
 
 // Built-in EN translations for GeoJSON typ values

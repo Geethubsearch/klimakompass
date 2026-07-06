@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- App Styles -->
-  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="stylesheet" href="css/style.css?v=13">
 </head>
 <body>
 
@@ -54,7 +54,7 @@
     <section class="hero" id="hero">
       <div class="hero__bg" role="presentation"></div>
       <div class="hero__content">
-        <div class="hero__badge" data-i18n="hero.badge">🌍 ClimateCompass Munich · SoSe 2026</div>
+        <div class="hero__badge" data-i18n="hero.badge">🌍 KlimaKompass München · SoSe 2026</div>
         <h1 class="hero__title" data-i18n="hero.title">
           München <span>nachhaltig</span><br>entdecken
         </h1>
@@ -68,6 +68,9 @@
           </button>
           <button class="btn-secondary" id="btn-hero-map" data-i18n="hero.btn.map">
             Karte erkunden 🗺️
+          </button>
+          <button class="btn-secondary" id="btn-hero-saved" data-i18n="hero.btn.saved">
+            Gespeicherte Orte 📌
           </button>
         </div>
       </div>
@@ -190,8 +193,8 @@
     <!-- VISITED SECTION -->
     <section class="visited-section hidden" id="visited-section">
       <div class="section-header">
-        <span class="section-label" data-i18n="visited.label">Meine Erkundung</span>
-        <h2 class="section-title" data-i18n="visited.title">Besuchte Orte</h2>
+        <span class="section-label" data-i18n="visited.label">Für später gespeichert</span>
+        <h2 class="section-title" data-i18n="visited.title">Gespeicherte Orte</h2>
       </div>
       <div class="visited-carousel" id="visited-carousel"></div>
     </section>
@@ -275,7 +278,7 @@
 
       <button class="layer-toggle-btn" id="toggle-sbahn">
         <span class="layer-toggle-icon">🚆</span>
-        <span class="layer-toggle-label" data-i18n="map.sbahn">S-Bahn &amp; Regio</span>
+        <span class="layer-toggle-label" data-i18n="map.sbahn">S-Bahn-Netz</span>
         <span class="layer-toggle-count">9</span>
       </button>
 
@@ -322,7 +325,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <!-- App (ES modules) -->
-<script type="module" src="js/app.js?v=33"></script>
+<script type="module" src="js/app.js?v=34"></script>
 
 <script> window.chtlConfig = { chatbotId: "7144714968", display: "page_inline" } </script>
 <script async data-id="7144714968" data-display="page_inline" id="chtl-script" type="text/javascript" src="https://chatling.ai/js/embed.js"></script>
